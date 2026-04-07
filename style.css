@@ -1,0 +1,50 @@
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+}
+
+.input-field {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px 16px;
+    border-radius: 14px;
+    color: white;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.input-field:focus {
+    border-color: #10b981;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.ai-bubble {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border-top-left-radius: 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    max-width: 85%;
+}
+
+.user-bubble {
+    background: rgba(16, 185, 129, 0.15);
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border-top-right-radius: 0;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    color: #ecfdf5;
+    font-size: 0.75rem;
+    max-width: 85%;
+    margin-left: auto;
+    text-align: right;
+}
+
+.scrollbar-thin::-webkit-scrollbar { width: 4px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); border-radius: 10px; }
